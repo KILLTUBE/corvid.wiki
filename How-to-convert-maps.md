@@ -1,0 +1,14 @@
+# Contents
+- Introduction
+- Prerequisites
+- Decompiling maps and extracting assets
+- Using Hammer editor to select the 3d skybox
+- Using Corvid
+   - Adding VPK files
+   - Adding game directories
+   - Converting a map
+   - Additional options
+- Using the assets and maps exported by Corvid
+   - Converting assets for older CoD titles
+- A brief look on Radiant
+- Bugs & issues
