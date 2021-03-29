@@ -1,1 +1,1 @@
-Welcome to the corvid wiki! 
+Welcome to the Corvid wiki! Here you will find some information on how to use Corvid to convert Source Engine maps and some technical information on how Corvid works.
